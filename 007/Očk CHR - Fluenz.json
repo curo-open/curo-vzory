@@ -53,7 +53,7 @@
         },
         "value": {
           "o": {
-            "value": "KP komp., TT 36,6°C, Intramuskulárne podanie inj. Bez komplikácií po podaní.<br>",
+            "value": "KP komp., TT 36,6°C, intranazálne podanie. Bez komplikácií po podaní.<br>",
             "props": {}
           }
         }
@@ -76,6 +76,10 @@
             "props": {}
           },
           "pulse": {
+            "value": "",
+            "props": {}
+          },
+          "tlak_strana": {
             "value": "",
             "props": {}
           },
@@ -103,6 +107,10 @@
             "value": "",
             "props": {}
           },
+          "ohr": {
+            "value": "",
+            "props": {}
+          },
           "o2": {
             "value": "",
             "props": {}
@@ -125,15 +133,15 @@
           "id": {
             "value": "[CHR] Chrípka",
             "props": {
-              "id": "CHR",
+              "idClassid": "ockovanie",
               "idEzid": "00000776815",
-              "idClassid": "ockovanie"
+              "id": "CHR"
             }
           },
           "datum": {
-            "value": "23.10.2024 14:03",
+            "value": "20.11.2026 09:44",
             "props": {
-              "propValue": "2024-10-23T12:03:07.905Z",
+              "propValue": "2026-11-20T08:44:30.298Z",
               "expr": "=teraz"
             }
           },
@@ -171,9 +179,9 @@
           "id": {
             "value": "[Z25.1] Potreba imunizácie výlučne proti chrípke",
             "props": {
-              "idClassid": "diagnoza",
+              "id": "Z25.1",
               "idEzid": "02089522300@9",
-              "id": "Z25.1"
+              "idClassid": "diagnoza"
             }
           },
           "text": {
@@ -194,27 +202,27 @@
           "id": {
             "value": "[6372B] Fluenz Tetra nosová suspenzná aerodisperzia | aer nau 10x0,2 ml (aplik.nos.jedn.skl.)",
             "props": {
-              "propDpl": 82.68,
-              "propSpUhr": "V",
-              "propUnit": "DF",
-              "propIo_0": "I00424",
-              "propGp": 0,
-              "propBal": 10,
-              "propUzp_1zvj": "15,086000",
-              "propAtcDoplnok": "nasal.",
-              "propVnl": "R",
-              "propCena": 233.54,
-              "propSdl": 10,
-              "propAtcName": "Očkovacia látka proti chrípke, živá oslabená",
-              "propOl": 1,
               "propKat": true,
-              "id": "6372B",
-              "idUl": "vaccinum influenzae vivum attenuatum pernasale",
-              "idAtc": "J07BB03",
-              "idSp": "nas",
-              "idF": "AER NAU",
+              "propOl": 1,
+              "propAtcName": "Očkovacia látka proti chrípke, živá oslabená",
+              "propSdl": 10,
+              "propCena": 233.54,
+              "propVnl": "R",
+              "propAtcDoplnok": "nasal.",
+              "propUzp_1zvj": "15,086000",
+              "propBal": 10,
+              "propGp": 0,
+              "propIo_0": "I00424",
+              "propUnit": "DF",
+              "propSpUhr": "V",
+              "propDpl": 82.68,
+              "idClassid": "liek",
               "idEzid": "00021173554",
-              "idClassid": "liek"
+              "idF": "AER NAU",
+              "idSp": "nas",
+              "idAtc": "J07BB03",
+              "idUl": "vaccinum influenzae vivum attenuatum pernasale",
+              "id": "6372B"
             }
           },
           "sn": {
@@ -251,39 +259,39 @@
           "id": {
             "value": "[6372B] Fluenz Tetra nosová suspenzná aerodisperzia | aer nau 10x0,2 ml (aplik.nos.jedn.skl.)",
             "props": {
-              "propDpl": 82.68,
-              "propSpUhr": "V",
-              "propUnit": "DF",
-              "propIo_0": "I00424",
-              "propGp": 0,
-              "propBal": 10,
-              "propUzp_1zvj": "15,086000",
-              "propAtcDoplnok": "nasal.",
-              "propVnl": "R",
-              "propCena": 233.54,
-              "propSdl": 10,
-              "propAtcName": "Očkovacia látka proti chrípke, živá oslabená",
-              "propOl": 1,
               "propKat": true,
-              "id": "6372B",
-              "idUl": "vaccinum influenzae vivum attenuatum pernasale",
-              "idAtc": "J07BB03",
-              "idSp": "nas",
-              "idF": "AER NAU",
+              "propOl": 1,
+              "propAtcName": "Očkovacia látka proti chrípke, živá oslabená",
+              "propSdl": 10,
+              "propCena": 233.54,
+              "propVnl": "R",
+              "propAtcDoplnok": "nasal.",
+              "propUzp_1zvj": "15,086000",
+              "propBal": 10,
+              "propGp": 0,
+              "propIo_0": "I00424",
+              "propUnit": "DF",
+              "propSpUhr": "V",
+              "propDpl": 82.68,
+              "idClassid": "liek",
               "idEzid": "00021173554",
-              "idClassid": "liek"
+              "idF": "AER NAU",
+              "idSp": "nas",
+              "idAtc": "J07BB03",
+              "idUl": "vaccinum influenzae vivum attenuatum pernasale",
+              "id": "6372B"
             }
           },
           "schedule": {
             "value": "Ad Manus Medici, SUS",
             "props": {
-              "propWay_code": "",
-              "propPeriod_t": "denne",
-              "propPeriod_code": "D",
-              "propForm_id": "SUS",
-              "propForm_t": "suspenzia",
+              "propType": "AMM",
               "propText": "",
-              "propType": "AMM"
+              "propForm_t": "suspenzia",
+              "propForm_id": "SUS",
+              "propPeriod_code": "D",
+              "propPeriod_t": "denne",
+              "propWay_code": ""
             }
           },
           "qty": {
@@ -373,9 +381,9 @@
             "value": "[252b] Očkovanie.",
             "props": {
               "propBody": 70,
-              "id": "252b",
+              "idClassid": "vykon",
               "idEzid": "00000467878@9",
-              "idClassid": "vykon"
+              "id": "252b"
             }
           },
           "count": {
@@ -399,8 +407,8 @@
   "description": "Očkovanie proti vírusu chrípky (chrípka)",
   "allowedUsers": [],
   "allowedIdentities": [],
-  "ct": "2024-09-24T11:41:20.094Z",
-  "mt": "2024-10-23T12:03:12.235Z",
+  "ct": "2026-11-20T08:44:48.885Z",
+  "mt": "2026-11-20T08:44:48.885Z",
   "owner": "admin",
   "source": "curo-open/curo-vzory#/007"
 }

@@ -1,16 +1,18 @@
 {
-  "type": null,
-  "summary": "genu DX - DISTORSIO",
+  "tags": [
+    "dekurz"
+  ],
+  "content": "<section data-type=\"od\" class=\"\" data-x-id=\"2\"><aside></aside><label class=\"section-label  \">Dôvod vyšetrenia​:</label><div class=\"FieldList hasActions\" data-name=\"reason\" data-prop-value=\"A\">neodkladná starostlivosť</div>​<label data-for=\"datum\" class=\"hidden\">zo dňa​</label><div class=\"FieldDate hasActions hidden\" placeholder=\"DD.MM.RRRR\" data-name=\"datum\"></div>​<label data-for=\"datumVyziadania\" class=\"hidden\">dátum vyžiadania​</label><div class=\"FieldDate hasActions hidden\" placeholder=\"DD.MM.RRRR\" data-name=\"datumVyziadania\"></div>​<label data-for=\"id\" class=\"hidden\">identifikátor​</label><div class=\"Field hidden\" data-name=\"id\"></div></section><section data-type=\"s\" class=\"\" data-x-id=\"3\"><aside></aside><label class=\"section-label  \">Subj.​:</label><div class=\"FieldHtml\" data-name=\"s\">pac. reklamuje bolesti ľavého kolena po podvrtnutí<br></div></section><section data-type=\"o\" class=\"\" data-x-id=\"4\"><aside></aside><label class=\"section-label  \">Obj.​:</label><div class=\"FieldHtml\" data-name=\"o\">vedomie lucídne, poloha aktívna, chôdza s napadaníma na ľ.DK, ľavé koleno bez náplne, patela nebalotuje, palp.alg. medial. štrbiny a parapatelarne medialne, Steinman negat., predná i zadná zasuvka negat., bez znamok instability, terminal F pre alg. obmedzená<br></div></section><section data-type=\"vd\" class=\"\" data-x-id=\"6\"><aside></aside><label class=\"section-label  \">Dg.​:</label><div class=\"FieldSearch hasActions highlight truncate\" data-name=\"id\" data-id=\"S83.6\" data-id-ezid=\"02089493650@12\" data-id-classid=\"diagnoza\" title=\"[S83.6] Vyvrtnutie a natiahnutie inej a bližšie neurčenej časti kolena\" style=\"width: 50ch;\" data-ignore-visited=\"true\">[S83.6] Vyvrtnutie a natiahnutie inej a bližšie neurčenej časti kolena</div>​<label data-for=\"text\" class=\"\">/​</label><div class=\"Field minor\" data-name=\"text\">Distorsio genu l sin</div></section><section data-type=\"vv\" class=\"\" data-x-id=\"7\"><aside></aside><label class=\"section-label  \">Výkon​:</label><div class=\"FieldSearch hasActions truncate\" data-name=\"id\" data-id=\"62\" data-id-ezid=\"00000117549@14\" data-id-classid=\"vykon\" data-prop-body=\"250\" title=\"[62] Cielené vyšetrenie dvoch alebo viacerých orgánových systémov alebo dispenzárna kontrola (cielená anamnéza, resp. anamnéza od poslednej kontroly), popis subjektívnych obtiaží, objektívny nález, vypísanie správy, záver, vypracovanie plánu do nasledujúc\" style=\"width: 50ch;\">[62] Cielené vyšetrenie dvoch alebo viacerých orgánových systémov alebo dispenzárna kontrola (cielená anamnéza, resp. anamnéza od poslednej kontroly), popis subjektívnych obtiaží, objektívny nález, vypísanie správy, záver, vypracovanie plánu do nasledujúc</div>​<label data-for=\"count\" class=\"\">počet​</label><div class=\"FieldN\" data-name=\"count\">1</div></section><section data-type=\"vv\" class=\"\" data-x-id=\"8\"><aside></aside><label class=\"section-label  \">Výkon​:</label><div class=\"FieldSearch hasActions truncate\" data-name=\"id\" data-id=\"15d\" data-id-ezid=\"02089714121@14\" data-id-classid=\"vykon\" data-prop-body=\"150\" title=\"[15d] Zhodnotenie rtg dokumentácie, ak nie je vykonané pracoviskom RTG, vrátane popisu v zdravotnej dokumentácii.\" style=\"width: 50ch;\">[15d] Zhodnotenie rtg dokumentácie, ak nie je vykonané pracoviskom RTG, vrátane popisu v zdravotnej dokumentácii.</div>​<label data-for=\"count\" class=\"\">počet​</label><div class=\"FieldN\" data-name=\"count\">1</div></section><section data-type=\"vv\" class=\"\" data-x-id=\"9\"><aside></aside><label class=\"section-label  \">Výkon​:</label><div class=\"FieldSearch hasActions truncate\" data-name=\"id\" data-id=\"200\" data-id-ezid=\"00000467498@14\" data-id-classid=\"vykon\" data-prop-body=\"70\" title=\"[200] Obväz s výnimkou rýchlych obväzov a sprejov, očných a ušných klapiek, trojuholníkových šatiek, hotových náplastí alebo hotových kravatových obväzov na rany. Obväzy podľa výkonu pod kódom 200 sa nemôžu nevykazovať, keď slúžia na krytie rán, ktoré vzni\" style=\"width: 50ch;\">[200] Obväz s výnimkou rýchlych obväzov a sprejov, očných a ušných klapiek, trojuholníkových šatiek, hotových náplastí alebo hotových kravatových obväzov na rany. Obväzy podľa výkonu pod kódom 200 sa nemôžu nevykazovať, keď slúžia na krytie rán, ktoré vzni</div>​<label data-for=\"count\" class=\"\">počet​</label><div class=\"FieldN\" data-name=\"count\">1</div></section><section data-type=\"th\" class=\"\" data-x-id=\"10\"><aside></aside><label class=\"section-label  \">Th. / Liečba​:</label><div class=\"FieldHtml\" data-name=\"th\">analgetiká, band.<br></div></section><section data-type=\"odp\" class=\"\" data-x-id=\"11\"><aside></aside><label class=\"section-label  \">Odporúčanie​:</label><div class=\"FieldHtml\" data-name=\"odp\">telesné šetrenie, kľudový režim s polohovaním končatiny, ko o tyž.<br></div></section><section data-x-id=\"13\" data-type=\"z-rtg\" class=\"_focus\"><aside></aside><label class=\"section-label  \">Žiadanka RTG​:</label>​<label data-for=\"dg_text\" class=\" _noval\">Diagnóza​</label><div class=\"_noval FieldSearch hasActions truncate _focus\" data-name=\"dg_text\" data-ignore-visited=\"true\" data-id=\"S83.40\" data-id-ezid=\"02089493544@12\" data-id-classid=\"diagnoza\" title=\"[S83.40] Vyvrtnutie a natiahnutie kolenného kĺbu, bližšie neurčený bočný väz\" style=\"width: 50ch;\">[S83.40] Vyvrtnutie a natiahnutie kolenného kĺbu, bližšie neurčený bočný väz</div>​<label data-for=\"predmet\" class=\" _noval\">Ktorá oblasť má byť vyšetrená​</label><div class=\"_noval Field\" data-name=\"predmet\">ľ. koleno</div>​<label data-for=\"ocakavanie\" class=\" _noval\">Očakávanie/otázka​</label><div class=\"_noval Field\" data-name=\"ocakavanie\"></div>​<label data-for=\"epikriza\" class=\" _noval\">Epikríza​</label><div class=\"_noval Field\" data-name=\"epikriza\"></div></section>",
+  "title": "Genu SIN - DISTORSIO",
+  "shortcut": "gds",
   "description": "Podvrtnutie ľavého kolena",
-  "content": "<section data-x-id=\"5\" data-type=\"od\" class=\"\"><aside></aside><label class=\"section-label  \">Dôvod vyšetrenia​:</label><div class=\"_noval FieldList hasActions\" data-name=\"reason\"></div>​<label data-for=\"datum\" class=\" _noval\">zo dňa​</label><div class=\"_noval FieldDate hasActions\" placeholder=\"DD.MM.RRRR\" data-name=\"datum\"></div>​<label data-for=\"datumVyziadania\" class=\" _noval\">dátum vyžiadania​</label><div class=\"_noval FieldDate hasActions\" placeholder=\"DD.MM.RRRR\" data-name=\"datumVyziadania\"></div>​<label data-for=\"id\" class=\" _noval\">identifikátor​</label><div class=\"_noval Field\" data-name=\"id\"></div></section><section data-x-id=\"6\" data-type=\"s\" class=\"\"><aside></aside><label class=\"section-label  \">Subj.​:</label><div class=\"FieldHtml\" data-name=\"s\">pac. reklamuje bolesti pravého kolena po podvrtnutí<br></div></section><section data-x-id=\"7\" data-type=\"o\" class=\"\"><aside></aside><label class=\"section-label  \">Obj.​:</label><div class=\"FieldHtml\" data-name=\"o\">vedomie lucídne, poloha aktívna, chôdza s napadaníma na pr.DK, pravé koleno bez náplne, patela nebalotuje, palp.alg. medial. štrbiny a parapatelarne medialne, Steinman negat., predná i zadná zasuvka negat., bez znamok instability, terminal F pre alg. obmedzená<br></div></section><section data-x-id=\"11\" data-type=\"pv\" class=\"\"><aside></aside><label class=\"section-label  \">Popis vyš.​:</label><div class=\"FieldList hasActions highlight\" data-name=\"typ\" data-prop-value=\"RTG\">RTG</div>​<label data-for=\"date\" class=\"ss _noval\">dátum vyšetrenia​</label><div class=\"_noval FieldDate hasActions ss\" placeholder=\"DD.MM.RRRR\" data-name=\"date\"></div>​<label data-for=\"me\" class=\"ss _noval\">mnou vyžiadané​</label><div class=\"_noval FieldSwitchX hasActions ss\" data-name=\"me\"></div>​<label data-for=\"popis\" class=\"\">popis:​</label><div class=\"FieldHtml\" data-name=\"popis\">bez TZ na skelete pr. kolena<br></div></section><section data-x-id=\"4\" data-type=\"vd\" class=\"\"><aside></aside><label class=\"section-label  \">Dg.​:</label><div class=\"FieldSearch hasActions highlight truncate\" data-name=\"id\" data-id-ezid=\"02089493650@12\" data-id=\"S83.6\" title=\"[S83.6] Vyvrtnutie a natiahnutie inej a bližšie neurčenej časti kolena\" style=\"width: 50ch;\">[S83.6] Vyvrtnutie a natiahnutie inej a bližšie neurčenej časti kolena</div>​<label data-for=\"text\" class=\" _noval\">/​</label><div class=\"_noval Field minor\" data-name=\"text\"></div></section><section data-x-id=\"1\" data-type=\"vv\" class=\"\"><aside></aside><label class=\"section-label  \">Výkon​:</label><div class=\"FieldSearch hasActions truncate\" data-name=\"id\" data-id-ezid=\"00000117549@14\" data-id=\"62\" data-prop-body=\"250\" title=\"[62] Cielené vyšetrenie dvoch alebo viacerých orgánových systémov alebo dispenzárna kontrola (cielená anamnéza, resp. anamnéza od poslednej kontroly), popis subjektívnych obtiaží, objektívny nález, vypísanie správy, záver, vypracovanie plánu do nasledujúc\" style=\"width: 50ch;\">[62] Cielené vyšetrenie dvoch alebo viacerých orgánových systémov alebo dispenzárna kontrola (cielená anamnéza, resp. anamnéza od poslednej kontroly), popis subjektívnych obtiaží, objektívny nález, vypísanie správy, záver, vypracovanie plánu do nasledujúc</div>​<label data-for=\"count\" class=\"\">počet​</label><div class=\"FieldN\" data-name=\"count\">1</div></section><section data-x-id=\"2\" data-type=\"vv\" class=\"\"><aside></aside><label class=\"section-label  \">Výkon​:</label><div class=\"FieldSearch hasActions truncate\" data-name=\"id\" data-id-ezid=\"02089714121@14\" data-id=\"15d\" data-prop-body=\"150\" title=\"[15d] Zhodnotenie rtg dokumentácie, ak nie je vykonané pracoviskom RTG, vrátane popisu v zdravotnej dokumentácii.\" style=\"width: 50ch;\">[15d] Zhodnotenie rtg dokumentácie, ak nie je vykonané pracoviskom RTG, vrátane popisu v zdravotnej dokumentácii.</div>​<label data-for=\"count\" class=\"\">počet​</label><div class=\"FieldN\" data-name=\"count\">1</div></section><section data-x-id=\"3\" data-type=\"vv\" class=\"\"><aside></aside><label class=\"section-label  \">Výkon​:</label><div class=\"FieldSearch hasActions truncate\" data-name=\"id\" data-id-ezid=\"00000467498@14\" data-id=\"200\" data-prop-body=\"70\" title=\"[200] Obväz s výnimkou rýchlych obväzov a sprejov, očných a ušných klapiek, trojuholníkových šatiek, hotových náplastí alebo hotových kravatových obväzov na rany. Obväzy podľa výkonu pod kódom 200 sa nemôžu nevykazovať, keď slúžia na krytie rán, ktoré vzni\" style=\"width: 50ch;\">[200] Obväz s výnimkou rýchlych obväzov a sprejov, očných a ušných klapiek, trojuholníkových šatiek, hotových náplastí alebo hotových kravatových obväzov na rany. Obväzy podľa výkonu pod kódom 200 sa nemôžu nevykazovať, keď slúžia na krytie rán, ktoré vzni</div>​<label data-for=\"count\" class=\"\">počet​</label><div class=\"FieldN\" data-name=\"count\">1</div></section><section data-x-id=\"8\" data-type=\"th\" class=\"\"><aside></aside><label class=\"section-label  \">Th. / Liečba​:</label><div class=\"FieldHtml\" data-name=\"th\">analgetiká, band.<br></div></section><section data-x-id=\"9\" data-type=\"odp\" class=\"\"><aside></aside><label class=\"section-label  \">Odporúčanie​:</label><div class=\"FieldHtml\" data-name=\"odp\">telesné šetrenie, kľudový režim s polohovaním končatiny, ko o tyž.<br></div></section>",
-  "title": "genu SIN - DISTORSIO",
-  "shortcut": "gds1",
+  "summary": "Genu SIN - DISTORSIO",
   "if": "",
   "data": {
     "_": {},
     "od": [
       {
-        "id": 5,
+        "id": 2,
         "order": 0,
         "props": {
           "type": "od"
@@ -27,7 +29,7 @@
     ],
     "s": [
       {
-        "id": 6,
+        "id": 3,
         "order": 1,
         "props": {
           "type": "s"
@@ -42,7 +44,7 @@
     ],
     "o": [
       {
-        "id": 7,
+        "id": 4,
         "order": 2,
         "props": {
           "type": "o"
@@ -55,39 +57,10 @@
         }
       }
     ],
-    "pv": [
-      {
-        "id": 11,
-        "order": 3,
-        "props": {
-          "type": "pv"
-        },
-        "value": {
-          "typ": {
-            "value": "RTG",
-            "props": {
-              "propValue": "RTG"
-            }
-          },
-          "date": {
-            "value": "",
-            "props": {}
-          },
-          "me": {
-            "value": "",
-            "props": {}
-          },
-          "popis": {
-            "value": "bez TZ na skelete ľ. kolena<br>",
-            "props": {}
-          }
-        }
-      }
-    ],
     "vd": [
       {
-        "id": 4,
-        "order": 4,
+        "id": 6,
+        "order": 3,
         "props": {
           "type": "vd"
         },
@@ -95,12 +68,13 @@
           "id": {
             "value": "[S83.6] Vyvrtnutie a natiahnutie inej a bližšie neurčenej časti kolena",
             "props": {
-              "id": "S83.6",
-              "idEzid": "02089493650@12"
+              "idClassid": "diagnoza",
+              "idEzid": "02089493650@12",
+              "id": "S83.6"
             }
           },
           "text": {
-            "value": "",
+            "value": "Distorsio genu l sin",
             "props": {}
           }
         }
@@ -108,8 +82,8 @@
     ],
     "vv": [
       {
-        "id": 1,
-        "order": 5,
+        "id": 7,
+        "order": 4,
         "props": {
           "type": "vv"
         },
@@ -118,8 +92,9 @@
             "value": "[62] Cielené vyšetrenie dvoch alebo viacerých orgánových systémov alebo dispenzárna kontrola (cielená anamnéza, resp. anamnéza od poslednej kontroly), popis subjektívnych obtiaží, objektívny nález, vypísanie správy, záver, vypracovanie plánu do nasledujúc",
             "props": {
               "propBody": 250,
-              "id": 62,
-              "idEzid": "00000117549@14"
+              "idClassid": "vykon",
+              "idEzid": "00000117549@14",
+              "id": 62
             }
           },
           "count": {
@@ -129,8 +104,8 @@
         }
       },
       {
-        "id": 2,
-        "order": 6,
+        "id": 8,
+        "order": 5,
         "props": {
           "type": "vv"
         },
@@ -139,8 +114,9 @@
             "value": "[15d] Zhodnotenie rtg dokumentácie, ak nie je vykonané pracoviskom RTG, vrátane popisu v zdravotnej dokumentácii.",
             "props": {
               "propBody": 150,
-              "id": "15d",
-              "idEzid": "02089714121@14"
+              "idClassid": "vykon",
+              "idEzid": "02089714121@14",
+              "id": "15d"
             }
           },
           "count": {
@@ -150,8 +126,8 @@
         }
       },
       {
-        "id": 3,
-        "order": 7,
+        "id": 9,
+        "order": 6,
         "props": {
           "type": "vv"
         },
@@ -160,8 +136,9 @@
             "value": "[200] Obväz s výnimkou rýchlych obväzov a sprejov, očných a ušných klapiek, trojuholníkových šatiek, hotových náplastí alebo hotových kravatových obväzov na rany. Obväzy podľa výkonu pod kódom 200 sa nemôžu nevykazovať, keď slúžia na krytie rán, ktoré vzni",
             "props": {
               "propBody": 70,
-              "id": 200,
-              "idEzid": "00000467498@14"
+              "idClassid": "vykon",
+              "idEzid": "00000467498@14",
+              "id": 200
             }
           },
           "count": {
@@ -173,8 +150,8 @@
     ],
     "th": [
       {
-        "id": 8,
-        "order": 8,
+        "id": 10,
+        "order": 7,
         "props": {
           "type": "th"
         },
@@ -188,8 +165,8 @@
     ],
     "odp": [
       {
-        "id": 9,
-        "order": 9,
+        "id": 11,
+        "order": 8,
         "props": {
           "type": "odp"
         },
@@ -200,9 +177,39 @@
           }
         }
       }
+    ],
+    "z-rtg": [
+      {
+        "id": 13,
+        "order": 9,
+        "props": {
+          "type": "z-rtg"
+        },
+        "value": {
+          "dg_text": {
+            "value": "[S83.40] Vyvrtnutie a natiahnutie kolenného kĺbu, bližšie neurčený bočný väz",
+            "props": {
+              "idClassid": "diagnoza",
+              "idEzid": "02089493544@12",
+              "id": "S83.40"
+            }
+          },
+          "predmet": {
+            "value": "ľ. koleno",
+            "props": {}
+          },
+          "ocakavanie": {
+            "value": "",
+            "props": {}
+          },
+          "epikriza": {
+            "value": "",
+            "props": {}
+          }
+        }
+      }
     ]
   },
-  "tags": [],
   "vars": {},
   "source": "curo-open/curo-vzory#/010SALING"
 }

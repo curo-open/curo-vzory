@@ -70,9 +70,9 @@
           "id": {
             "value": "[Z24.6] Potreba imunizácie proti vírusovej hepatitíde",
             "props": {
-              "idClassid": "diagnoza",
+              "id": "Z24.6",
               "idEzid": "02089522276@9",
-              "id": "Z24.6"
+              "idClassid": "diagnoza"
             }
           },
           "text": {
@@ -93,15 +93,15 @@
           "id": {
             "value": "[VHA] Vírusová hepatitíde A",
             "props": {
-              "id": "VHA",
+              "idClassid": "ockovanie",
               "idEzid": "00000776773@3",
-              "idClassid": "ockovanie"
+              "id": "VHA"
             }
           },
           "datum": {
-            "value": "25.04.2025 13:34",
+            "value": "20.11.2026 09:46",
             "props": {
-              "propValue": "2025-04-25T11:34:25.690Z",
+              "propValue": "2026-11-20T08:46:13.404Z",
               "expr": "=teraz"
             }
           },
@@ -137,30 +137,30 @@
         },
         "value": {
           "id": {
-            "value": "[25982] HAVRIX 720 Junior monodose | sus inj 1x0,5 ml/720 E.U. (striek.inj.skl.napln.s ihlou)",
+            "value": "[25980] Havrix 1440 (1 ml/dávka) injekčná suspenzia v naplnenej injekčnej striekačke | sus iru 1x1 ml/1440 E.U. (striek.inj.skl.napln.+ 1 ihla)",
             "props": {
-              "propDpl": 0,
-              "propSpUhr": "V",
-              "propUnit": "DF",
+              "propKat": true,
+              "propOl": 0,
+              "propAtcName": "Očkovacia látka proti hepatitíde A, inaktivovaná, neporušený vírus",
+              "propSdl": 1,
+              "propCena": 22.71,
+              "propVnl": "R",
+              "propAtcDoplnok": "parent.",
+              "propUzp_1zvj": "100,0000 %",
+              "propBal": 1,
+              "propGp": 0,
               "propIo_1": "I00473",
               "propIo_0": "I00472",
-              "propGp": 0,
-              "propBal": 1,
-              "propUzp_1zvj": "100,0000 %",
-              "propAtcDoplnok": "parent.",
-              "propVnl": "R",
-              "propCena": 15.42,
-              "propSdl": 1,
-              "propAtcName": "Očkovacia látka proti hepatitíde A, inaktivovaná, neporušený vírus",
-              "propOl": 1,
-              "propKat": true,
-              "id": 25982,
-              "idUl": "",
-              "idAtc": "J07BC02",
+              "propUnit": "DF",
+              "propSpUhr": "V",
+              "propDpl": 0,
+              "idClassid": "liek",
+              "idUl": "HEPATITIS A VIRUS INACTIVATUM",
               "idSp": "imu",
-              "idF": "SUS INJ",
-              "idEzid": "00020569430",
-              "idClassid": "liek"
+              "id": 25980,
+              "idF": "SUS IRU",
+              "idEzid": "00020554432",
+              "idAtc": "J07BC02"
             }
           },
           "sn": {
@@ -193,42 +193,42 @@
         },
         "value": {
           "id": {
-            "value": "[25982] HAVRIX 720 Junior monodose | sus inj 1x0,5 ml/720 E.U. (striek.inj.skl.napln.s ihlou)",
+            "value": "[25980] Havrix 1440 (1 ml/dávka) injekčná suspenzia v naplnenej injekčnej striekačke | sus iru 1x1 ml/1440 E.U. (striek.inj.skl.napln.+ 1 ihla)",
             "props": {
-              "propDpl": 0,
-              "propSpUhr": "V",
-              "propUnit": "DF",
+              "propKat": true,
+              "propOl": 0,
+              "propAtcName": "Očkovacia látka proti hepatitíde A, inaktivovaná, neporušený vírus",
+              "propSdl": 1,
+              "propCena": 22.71,
+              "propVnl": "R",
+              "propAtcDoplnok": "parent.",
+              "propUzp_1zvj": "100,0000 %",
+              "propBal": 1,
+              "propGp": 0,
               "propIo_1": "I00473",
               "propIo_0": "I00472",
-              "propGp": 0,
-              "propBal": 1,
-              "propUzp_1zvj": "100,0000 %",
-              "propAtcDoplnok": "parent.",
-              "propVnl": "R",
-              "propCena": 15.42,
-              "propSdl": 1,
-              "propAtcName": "Očkovacia látka proti hepatitíde A, inaktivovaná, neporušený vírus",
-              "propOl": 1,
-              "propKat": true,
-              "id": 25982,
-              "idUl": "",
-              "idAtc": "J07BC02",
+              "propUnit": "DF",
+              "propSpUhr": "V",
+              "propDpl": 0,
+              "idClassid": "liek",
+              "idUl": "HEPATITIS A VIRUS INACTIVATUM",
               "idSp": "imu",
-              "idF": "SUS INJ",
-              "idEzid": "00020569430",
-              "idClassid": "liek"
+              "id": 25980,
+              "idF": "SUS IRU",
+              "idEzid": "00020554432",
+              "idAtc": "J07BC02"
             }
           },
           "schedule": {
             "value": "Ad Manus Medici, SUS",
             "props": {
-              "propType": "AMM",
-              "propText": "",
-              "propForm_t": "suspenzia",
-              "propForm_id": "SUS",
-              "propPeriod_code": "D",
+              "propWay_code": "",
               "propPeriod_t": "denne",
-              "propWay_code": ""
+              "propPeriod_code": "D",
+              "propForm_id": "SUS",
+              "propForm_t": "suspenzia",
+              "propText": "",
+              "propType": "AMM"
             }
           },
           "qty": {
@@ -318,9 +318,9 @@
             "value": "[252b] Očkovanie.",
             "props": {
               "propBody": 70,
-              "idClassid": "vykon",
+              "id": "252b",
               "idEzid": "00000467878@7",
-              "id": "252b"
+              "idClassid": "vykon"
             }
           },
           "count": {
@@ -367,8 +367,8 @@
   "type": "examination",
   "allowedUsers": [],
   "allowedIdentities": [],
-  "mt": "2025-04-25T11:34:28.114Z",
-  "ct": "2024-10-23T08:35:58.702Z",
+  "mt": "2026-11-20T08:46:59.018Z",
+  "ct": "2026-11-20T08:46:59.018Z",
   "owner": "admin",
   "source": "curo-open/curo-vzory#/007"
 }
